@@ -1,0 +1,14 @@
+venv
+venv/**
+**/venv
+**/venv/**
+.git
+.git/**
+__pycache__
+__pycache__/**
+**/*.pyc
+**/*.pyo
+**/*.pyd
+.db
+.db/**
+ai_models/datasets/
